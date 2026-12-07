@@ -1,0 +1,290 @@
+{
+  "title": "How a Hole Becomes a Subway",
+  "tone": "build",
+  "voice": {
+    "provider": "eleven",
+    "voice_id": "pNInz6obpgDQGcFmaJgB",
+    "name": "Adam",
+    "model": "eleven_multilingual_v2",
+    "settings": {
+      "stability": 0.35,
+      "similarity_boost": 0.8,
+      "style": 0.45,
+      "use_speaker_boost": true,
+      "speed": 1.12
+    }
+  },
+  "scratch": {
+    "voice": "Eddy (English (US))",
+    "rate": 255
+  },
+  "lead": 0.06,
+  "gap": 0.04,
+  "tail": 1.3,
+  "look": {
+    "exposure": 1.25,
+    "bloom": 0.12,
+    "fill": 0.45,
+    "toneMapping": "neutral",
+    "vignette": 0.08,
+    "grain": 0.012,
+    "warm": 0.4,
+    "saturation": 1.06,
+    "lift": 0.01
+  },
+  "beats": [
+    {
+      "id": "hook",
+      "say": "You're stuck in traffic, so you grab a shovel and dig straight down.",
+      "callouts": [
+        {
+          "at": "traffic",
+          "text": "HONK!",
+          "style": "sfx",
+          "pos": [
+            0.64,
+            0.36
+          ],
+          "hold": 0.9
+        }
+      ]
+    },
+    {
+      "id": "congrats",
+      "say": "Congratulations, you've built a subway. It goes nowhere, and a raccoon has already moved in.",
+      "callouts": [
+        {
+          "at": "raccoon",
+          "text": "TENANT",
+          "style": "stamp",
+          "hold": 1.5
+        }
+      ]
+    },
+    {
+      "id": "cavein",
+      "say": "You send Gary down to inspect it. The walls immediately give up. Gary is now a fossil.",
+      "callouts": [
+        {
+          "at": "give",
+          "text": "CRUMBLE!",
+          "style": "sfx",
+          "pos": [
+            0.7,
+            0.2
+          ],
+          "hold": 0.9
+        }
+      ]
+    },
+    {
+      "id": "shoring",
+      "say": "So you dig him out and line the walls with planks and beams. This is called shoring. It's a bouncer for dirt. Dirt is not on the list.",
+      "callouts": [
+        {
+          "at": "shoring",
+          "text": "SHORING",
+          "style": "term"
+        }
+      ]
+    },
+    {
+      "id": "water",
+      "say": "Gary digs deeper, and the floor starts leaking. You've hit the water table, where the ground is a soggy sponge. Gary can't swim. The raccoon brought a floatie.",
+      "callouts": [
+        {
+          "at": "table",
+          "text": "WATER TABLE",
+          "style": "term",
+          "until": "sponge"
+        }
+      ]
+    },
+    {
+      "id": "pumps",
+      "say": "So you install pumps that never stop. New York's subway pumps out 13 million gallons on a dry day. Yours drain into that guy's car.",
+      "callouts": [
+        {
+          "at": "pumps",
+          "text": "PUMPS",
+          "style": "term",
+          "until": "stop"
+        },
+        {
+          "at": "13",
+          "text": "13,000,000 GALLONS",
+          "style": "label",
+          "until": "day"
+        },
+        {
+          "at": "car",
+          "text": "HONK!",
+          "style": "sfx",
+          "pos": [
+            0.64,
+            0.34
+          ],
+          "hold": 0.9
+        }
+      ]
+    },
+    {
+      "id": "byhand",
+      "say": "Now Gary digs sideways across town. With one shovel, that's about 100 years. His beard is now longer than the tunnel.",
+      "callouts": [
+        {
+          "at": "100",
+          "text": "100 YEARS",
+          "style": "label",
+          "until": "years"
+        }
+      ]
+    },
+    {
+      "id": "tbm",
+      "say": "So you buy a tunnel boring machine: a giant spinning cheese grater. It chews 50 feet a day. A snail just lapped it.",
+      "callouts": [
+        {
+          "at": "tunnel",
+          "text": "TUNNEL BORING MACHINE",
+          "style": "term",
+          "until": "machine"
+        },
+        {
+          "at": "50",
+          "text": "50 FEET A DAY",
+          "style": "label",
+          "until": "day"
+        }
+      ]
+    },
+    {
+      "id": "sink",
+      "say": "Bad news: that dirt was holding up a bakery. This is called settlement. The bakery is now sinking into your tunnel, croissants first.",
+      "callouts": [
+        {
+          "at": "settlement",
+          "text": "SETTLEMENT",
+          "style": "term",
+          "y": 0.4
+        }
+      ]
+    },
+    {
+      "id": "rings",
+      "say": "So as it digs, it bolts in concrete segment rings, 60 tons each. They hold the street up. Basically, load-bearing donuts. Gary tried to carry one. Gary is now a pancake.",
+      "callouts": [
+        {
+          "at": "segment",
+          "text": "SEGMENT RINGS",
+          "style": "term",
+          "until": "rings"
+        },
+        {
+          "at": "60",
+          "text": "60 TONS EACH",
+          "style": "label",
+          "until": "each"
+        },
+        {
+          "at": "pancake",
+          "text": "SPLAT!",
+          "style": "sfx",
+          "pos": [
+            0.62,
+            0.3
+          ],
+          "hold": 0.9
+        }
+      ]
+    },
+    {
+      "id": "air",
+      "say": "Miles of tunnel, zero fresh air. Gary passes out. The pigeon is fine. So you add ventilation shafts: giant fans that blast fresh air down from the street. Gary wakes up. Mid-air.",
+      "callouts": [
+        {
+          "at": "ventilation",
+          "text": "VENTILATION SHAFTS",
+          "style": "term",
+          "until": "street"
+        }
+      ]
+    },
+    {
+      "id": "power",
+      "say": "The trains need power, so you add a third rail: 625 volts. Don't touch it, Gary. Gary touched it. Gary is now a nightlight.",
+      "callouts": [
+        {
+          "at": "third",
+          "text": "THIRD RAIL",
+          "style": "term",
+          "until": "rail"
+        },
+        {
+          "at": "625",
+          "text": "625 VOLTS",
+          "style": "label",
+          "until": "volts"
+        },
+        {
+          "at": "it",
+          "text": "ZAP!",
+          "style": "sfx",
+          "pos": [
+            0.72,
+            0.22
+          ],
+          "hold": 0.9,
+          "nth": 2
+        }
+      ]
+    },
+    {
+      "id": "finish",
+      "say": "Add stations, escalators, turnstiles, a map nobody understands, and one mysterious puddle that never dries."
+    },
+    {
+      "id": "end",
+      "say": "Congratulations, you've built a subway. You just wanted to skip traffic. Now it costs 4.3 billion dollars a mile, you're stuck in train traffic, Gary pays 3 dollars to ride the hole he dug, and the raccoon rides free.",
+      "callouts": [
+        {
+          "at": "4.3",
+          "text": "$4,300,000,000 / MILE",
+          "style": "money",
+          "until": "mile"
+        },
+        {
+          "at": "traffic",
+          "nth": 2,
+          "text": "HONK! HONK!",
+          "style": "sfx",
+          "pos": [
+            0.68,
+            0.64
+          ],
+          "hold": 0.9
+        },
+        {
+          "at": "3",
+          "text": "$3 A RIDE",
+          "style": "money",
+          "until": "dollars",
+          "nth": 1,
+          "x": 0.7,
+          "y": 0.66
+        },
+        {
+          "at": "free",
+          "text": "RIDES FREE",
+          "style": "stamp",
+          "hold": 1.4,
+          "y": 0.6,
+          "x": 0.5
+        }
+      ]
+    }
+  ],
+  "fps": 60,
+  "motionBlur": 2,
+  "tempo": 1.15
+}

@@ -1,0 +1,1778 @@
+{
+ "title": "010 - What if every person's height doubled overnight? (mock-epic kaiju march + heavy foley)",
+ "duration": 71.0,
+ "target_lufs": -15.0,
+ "limiter_ceiling_dbtp": -1.5,
+ "end_fade": [
+  70.6,
+  71.0
+ ],
+ "stem_gain_db": {
+  "music": -6.0,
+  "sfx": 13.0,
+  "amb": 10.0
+ },
+ "stem_dynamics": {
+  "music": {
+   "limit_dbfs": -3.0,
+   "lim_win": 0.015
+  },
+  "sfx": {
+   "comp_thr_dbfs": -14.0,
+   "ratio": 2.5,
+   "win": 0.004,
+   "limit_dbfs": -4.0
+  }
+ },
+ "sfx_lowpass_hz": 5000,
+ "shots": [
+  0,
+  6.6,
+  11.8,
+  17.2,
+  22.4,
+  27.6,
+  33.2,
+  38.8,
+  44.4,
+  49.8,
+  55.2,
+  60.4,
+  66.4,
+  71.0
+ ],
+ "ambience": [
+  {
+   "sound": "room_tone",
+   "t0": 0.0,
+   "t1": 11.85,
+   "fade_in": 0.6,
+   "fade_out": 0.06,
+   "gain_db": -40
+  },
+  {
+   "sound": "crickets",
+   "t0": 0.0,
+   "t1": 6.65,
+   "fade_in": 0.8,
+   "fade_out": 0.06,
+   "gain_db": -42,
+   "args": {
+    "count": 3,
+    "density": 0.5
+   },
+   "seed": 1
+  },
+  {
+   "sound": "turbines",
+   "t0": 6.6,
+   "t1": 11.85,
+   "fade_in": 0.05,
+   "fade_out": 0.06,
+   "gain_db": -50,
+   "args": {
+    "rate": 2.2
+   },
+   "seed": 3
+  },
+  {
+   "sound": "room_tone",
+   "t0": 11.8,
+   "t1": 17.25,
+   "fade_in": 0.05,
+   "fade_out": 0.06,
+   "gain_db": -40
+  },
+  {
+   "sound": "city_day",
+   "t0": 17.2,
+   "t1": 33.25,
+   "fade_in": 0.05,
+   "fade_out": 0.06,
+   "gain_db": -44,
+   "args": {
+    "murmur": 0.3,
+    "traffic": 0.4
+   },
+   "seed": 1
+  },
+  {
+   "sound": "city_day",
+   "t0": 33.2,
+   "t1": 38.85,
+   "fade_in": 0.05,
+   "fade_out": 0.06,
+   "gain_db": -40,
+   "seed": 2
+  },
+  {
+   "sound": "cabin_hum",
+   "t0": 38.8,
+   "t1": 44.45,
+   "fade_in": 0.05,
+   "fade_out": 0.06,
+   "gain_db": -36,
+   "seed": 1
+  },
+  {
+   "sound": "room_tone",
+   "t0": 44.4,
+   "t1": 49.85,
+   "fade_in": 0.05,
+   "fade_out": 0.06,
+   "gain_db": -40
+  },
+  {
+   "sound": "city_day",
+   "t0": 44.4,
+   "t1": 49.85,
+   "fade_in": 0.05,
+   "fade_out": 0.06,
+   "gain_db": -44,
+   "args": {
+    "murmur": 1.0,
+    "traffic": 0.0
+   },
+   "seed": 3
+  },
+  {
+   "sound": "city_day",
+   "t0": 49.8,
+   "t1": 55.25,
+   "fade_in": 0.05,
+   "fade_out": 0.06,
+   "gain_db": -46,
+   "args": {
+    "murmur": 0.2,
+    "traffic": 0.3
+   },
+   "seed": 4
+  },
+  {
+   "sound": "traffic_flow",
+   "t0": 55.2,
+   "t1": 60.45,
+   "fade_in": 0.05,
+   "fade_out": 0.06,
+   "gain_db": -40,
+   "seed": 1
+  },
+  {
+   "sound": "city_day",
+   "t0": 60.4,
+   "t1": 71.0,
+   "fade_in": 0.05,
+   "fade_out": 1.0,
+   "gain_db": -46,
+   "args": {
+    "murmur": 0.2,
+    "traffic": 0.3
+   },
+   "seed": 5
+  }
+ ],
+ "events": [
+  {
+   "t": 0.5,
+   "sound": "snore",
+   "args": {
+    "dur": 1.8
+   },
+   "gain_db": -26,
+   "pan": -0.05,
+   "room": -16
+  },
+  {
+   "t": 2.3,
+   "sound": "snore",
+   "args": {
+    "dur": 1.8
+   },
+   "gain_db": -26,
+   "pan": -0.05,
+   "room": -16
+  },
+  {
+   "t": 4.25,
+   "sound": "blanket_rustle",
+   "args": {
+    "dur": 1.2,
+    "softness": 0.5,
+    "intensity": 1.0,
+    "strokes": 3
+   },
+   "gain_db": -22,
+   "pan": 0.0,
+   "room": -14
+  },
+  {
+   "t": 5.6,
+   "sound": "wood_snap",
+   "args": {
+    "size": 1.2
+   },
+   "gain_db": -13,
+   "pan": 0.0,
+   "room": -12
+  },
+  {
+   "t": 7.45,
+   "sound": "bonk",
+   "gain_db": -15,
+   "pan": -0.1,
+   "room": -12
+  },
+  {
+   "t": 9.1,
+   "sound": "giant_step",
+   "args": {
+    "size": 1.1,
+    "surface": "wood"
+   },
+   "gain_db": -21,
+   "pan": -0.1,
+   "room": -16
+  },
+  {
+   "t": 9.967,
+   "sound": "giant_step",
+   "args": {
+    "size": 1.1,
+    "surface": "wood"
+   },
+   "gain_db": -22.5,
+   "pan": -0.23333333333333334,
+   "room": -16
+  },
+  {
+   "t": 10.833,
+   "sound": "giant_step",
+   "args": {
+    "size": 1.1,
+    "surface": "wood"
+   },
+   "gain_db": -21,
+   "pan": -0.3666666666666667,
+   "room": -16
+  },
+  {
+   "t": 11.7,
+   "sound": "giant_step",
+   "args": {
+    "size": 1.1,
+    "surface": "wood"
+   },
+   "gain_db": -22.5,
+   "pan": -0.5,
+   "room": -16
+  },
+  {
+   "t": 14.45,
+   "sound": "slurp",
+   "args": {
+    "dur": 0.8
+   },
+   "gain_db": -24,
+   "pan": -0.15,
+   "room": -16
+  },
+  {
+   "t": 17.400000000000002,
+   "sound": "door_open",
+   "args": {
+    "creak": 0.4,
+    "pitch": 0.75
+   },
+   "gain_db": -30,
+   "pan": -0.2,
+   "room": -16
+  },
+  {
+   "t": 18.1,
+   "sound": "door_open",
+   "args": {
+    "creak": 0.4,
+    "pitch": 0.75
+   },
+   "gain_db": -30,
+   "pan": -0.2,
+   "room": -16
+  },
+  {
+   "t": 19.1,
+   "sound": "door_open",
+   "args": {
+    "creak": 0.4,
+    "pitch": 0.75
+   },
+   "gain_db": -30,
+   "pan": -0.2,
+   "room": -16
+  },
+  {
+   "t": 17.3,
+   "sound": "giant_step",
+   "args": {
+    "size": 1.2,
+    "surface": "ground"
+   },
+   "gain_db": -22,
+   "pan": 0.5
+  },
+  {
+   "t": 18.133,
+   "sound": "giant_step",
+   "args": {
+    "size": 1.2,
+    "surface": "ground"
+   },
+   "gain_db": -23.5,
+   "pan": 0.35
+  },
+  {
+   "t": 18.967,
+   "sound": "giant_step",
+   "args": {
+    "size": 1.2,
+    "surface": "ground"
+   },
+   "gain_db": -22,
+   "pan": 0.2
+  },
+  {
+   "t": 19.8,
+   "sound": "giant_step",
+   "args": {
+    "size": 1.2,
+    "surface": "ground"
+   },
+   "gain_db": -23.5,
+   "pan": 0.04999999999999999
+  },
+  {
+   "t": 20.633,
+   "sound": "giant_step",
+   "args": {
+    "size": 1.2,
+    "surface": "ground"
+   },
+   "gain_db": -22,
+   "pan": -0.09999999999999998
+  },
+  {
+   "t": 21.467,
+   "sound": "giant_step",
+   "args": {
+    "size": 1.2,
+    "surface": "ground"
+   },
+   "gain_db": -23.5,
+   "pan": -0.25
+  },
+  {
+   "t": 22.3,
+   "sound": "giant_step",
+   "args": {
+    "size": 1.2,
+    "surface": "ground"
+   },
+   "gain_db": -22,
+   "pan": -0.4
+  },
+  {
+   "t": 20.1,
+   "sound": "wood_snap",
+   "args": {
+    "size": 1.0
+   },
+   "gain_db": -15,
+   "pan": -0.2
+  },
+  {
+   "t": 22.5,
+   "sound": "giant_step",
+   "args": {
+    "size": 1.1,
+    "surface": "ground"
+   },
+   "gain_db": -24,
+   "pan": 0.0
+  },
+  {
+   "t": 23.4,
+   "sound": "giant_step",
+   "args": {
+    "size": 1.1,
+    "surface": "ground"
+   },
+   "gain_db": -25.5,
+   "pan": 0.03333333333333333
+  },
+  {
+   "t": 24.3,
+   "sound": "giant_step",
+   "args": {
+    "size": 1.1,
+    "surface": "ground"
+   },
+   "gain_db": -24,
+   "pan": 0.06666666666666667
+  },
+  {
+   "t": 25.2,
+   "sound": "giant_step",
+   "args": {
+    "size": 1.1,
+    "surface": "ground"
+   },
+   "gain_db": -25.5,
+   "pan": 0.1
+  },
+  {
+   "t": 22.5,
+   "sound": "footstep",
+   "args": {
+    "weight": 0.3,
+    "scuff": 0.4
+   },
+   "gain_db": -38,
+   "pan": 0.25
+  },
+  {
+   "t": 22.69,
+   "sound": "footstep",
+   "args": {
+    "weight": 0.3,
+    "scuff": 0.4
+   },
+   "gain_db": -38,
+   "pan": 0.25
+  },
+  {
+   "t": 22.88,
+   "sound": "footstep",
+   "args": {
+    "weight": 0.3,
+    "scuff": 0.4
+   },
+   "gain_db": -38,
+   "pan": 0.25
+  },
+  {
+   "t": 23.07,
+   "sound": "footstep",
+   "args": {
+    "weight": 0.3,
+    "scuff": 0.4
+   },
+   "gain_db": -38,
+   "pan": 0.25
+  },
+  {
+   "t": 23.26,
+   "sound": "footstep",
+   "args": {
+    "weight": 0.3,
+    "scuff": 0.4
+   },
+   "gain_db": -38,
+   "pan": 0.25
+  },
+  {
+   "t": 23.45,
+   "sound": "footstep",
+   "args": {
+    "weight": 0.3,
+    "scuff": 0.4
+   },
+   "gain_db": -38,
+   "pan": 0.25
+  },
+  {
+   "t": 23.64,
+   "sound": "footstep",
+   "args": {
+    "weight": 0.3,
+    "scuff": 0.4
+   },
+   "gain_db": -38,
+   "pan": 0.25
+  },
+  {
+   "t": 23.83,
+   "sound": "footstep",
+   "args": {
+    "weight": 0.3,
+    "scuff": 0.4
+   },
+   "gain_db": -38,
+   "pan": 0.25
+  },
+  {
+   "t": 24.02,
+   "sound": "footstep",
+   "args": {
+    "weight": 0.3,
+    "scuff": 0.4
+   },
+   "gain_db": -38,
+   "pan": 0.25
+  },
+  {
+   "t": 24.21,
+   "sound": "footstep",
+   "args": {
+    "weight": 0.3,
+    "scuff": 0.4
+   },
+   "gain_db": -38,
+   "pan": 0.25
+  },
+  {
+   "t": 24.4,
+   "sound": "footstep",
+   "args": {
+    "weight": 0.3,
+    "scuff": 0.4
+   },
+   "gain_db": -38,
+   "pan": 0.25
+  },
+  {
+   "t": 24.59,
+   "sound": "footstep",
+   "args": {
+    "weight": 0.3,
+    "scuff": 0.4
+   },
+   "gain_db": -38,
+   "pan": 0.25
+  },
+  {
+   "t": 24.78,
+   "sound": "footstep",
+   "args": {
+    "weight": 0.3,
+    "scuff": 0.4
+   },
+   "gain_db": -38,
+   "pan": 0.25
+  },
+  {
+   "t": 24.97,
+   "sound": "footstep",
+   "args": {
+    "weight": 0.3,
+    "scuff": 0.4
+   },
+   "gain_db": -38,
+   "pan": 0.25
+  },
+  {
+   "t": 25.62,
+   "sound": "dog_bark",
+   "args": {
+    "pitch": 1.0
+   },
+   "gain_db": -22,
+   "pan": 0.25
+  },
+  {
+   "t": 25.95,
+   "sound": "dog_bark",
+   "args": {
+    "pitch": 1.0
+   },
+   "gain_db": -22,
+   "pan": 0.25
+  },
+  {
+   "t": 26.55,
+   "sound": "dog_bark",
+   "args": {
+    "pitch": 1.0
+   },
+   "gain_db": -22,
+   "pan": 0.25
+  },
+  {
+   "t": 27.75,
+   "sound": "giant_step",
+   "args": {
+    "size": 1.1,
+    "surface": "ground"
+   },
+   "gain_db": -23,
+   "pan": 0.4
+  },
+  {
+   "t": 28.675,
+   "sound": "giant_step",
+   "args": {
+    "size": 1.1,
+    "surface": "ground"
+   },
+   "gain_db": -24.5,
+   "pan": 0.275
+  },
+  {
+   "t": 29.6,
+   "sound": "giant_step",
+   "args": {
+    "size": 1.1,
+    "surface": "ground"
+   },
+   "gain_db": -23,
+   "pan": 0.15000000000000002
+  },
+  {
+   "t": 31.35,
+   "sound": "car_crash",
+   "args": {
+    "weight": 1.3
+   },
+   "gain_db": -12,
+   "pan": 0.15
+  },
+  {
+   "t": 31.5,
+   "sound": "metal_groan",
+   "args": {
+    "pitch": 1.2
+   },
+   "gain_db": -24,
+   "pan": 0.15
+  },
+  {
+   "t": 31.7,
+   "sound": "car_horn",
+   "args": {
+    "dur": 0.35,
+    "pitch": 1.0,
+    "distance": 0.2
+   },
+   "gain_db": -28,
+   "pan": 0.15
+  },
+  {
+   "t": 32.3,
+   "sound": "car_horn",
+   "args": {
+    "dur": 0.35,
+    "pitch": 1.0,
+    "distance": 0.2
+   },
+   "gain_db": -28,
+   "pan": 0.15
+  },
+  {
+   "t": 32.9,
+   "sound": "car_horn",
+   "args": {
+    "dur": 0.35,
+    "pitch": 1.0,
+    "distance": 0.2
+   },
+   "gain_db": -28,
+   "pan": 0.15
+  },
+  {
+   "t": 35.05,
+   "sound": "giant_step",
+   "args": {
+    "size": 1.1,
+    "surface": "ground"
+   },
+   "gain_db": -24,
+   "pan": 0.3
+  },
+  {
+   "t": 35.8,
+   "sound": "giant_step",
+   "args": {
+    "size": 1.1,
+    "surface": "ground"
+   },
+   "gain_db": -25.5,
+   "pan": 0.09999999999999998
+  },
+  {
+   "t": 36.55,
+   "sound": "giant_step",
+   "args": {
+    "size": 1.1,
+    "surface": "ground"
+   },
+   "gain_db": -24,
+   "pan": -0.10000000000000003
+  },
+  {
+   "t": 36.7,
+   "sound": "metal_groan",
+   "args": {
+    "pitch": 0.8,
+    "dur": 1.8
+   },
+   "gain_db": -13,
+   "pan": -0.1,
+   "room": -16
+  },
+  {
+   "t": 36.75,
+   "sound": "car_crash",
+   "args": {
+    "weight": 0.8
+   },
+   "gain_db": -24,
+   "pan": -0.1
+  },
+  {
+   "t": 39.2,
+   "sound": "plush_place",
+   "gain_db": -36,
+   "pan": 0.0,
+   "room": -16
+  },
+  {
+   "t": 39.8,
+   "sound": "plush_place",
+   "gain_db": -36,
+   "pan": 0.0,
+   "room": -16
+  },
+  {
+   "t": 40.4,
+   "sound": "plush_place",
+   "gain_db": -36,
+   "pan": 0.0,
+   "room": -16
+  },
+  {
+   "t": 41.0,
+   "sound": "plush_place",
+   "gain_db": -36,
+   "pan": 0.0,
+   "room": -16
+  },
+  {
+   "t": 41.6,
+   "sound": "plush_place",
+   "gain_db": -36,
+   "pan": 0.0,
+   "room": -16
+  },
+  {
+   "t": 42.2,
+   "sound": "plush_place",
+   "gain_db": -36,
+   "pan": 0.0,
+   "room": -16
+  },
+  {
+   "t": 42.8,
+   "sound": "plush_place",
+   "gain_db": -36,
+   "pan": 0.0,
+   "room": -16
+  },
+  {
+   "t": 43.4,
+   "sound": "plush_place",
+   "gain_db": -36,
+   "pan": 0.0,
+   "room": -16
+  },
+  {
+   "t": 44.5,
+   "sound": "giant_step",
+   "args": {
+    "size": 0.8,
+    "surface": "ground"
+   },
+   "gain_db": -31,
+   "pan": -0.3
+  },
+  {
+   "t": 44.847,
+   "sound": "giant_step",
+   "args": {
+    "size": 0.8,
+    "surface": "ground"
+   },
+   "gain_db": -32.5,
+   "pan": -0.26
+  },
+  {
+   "t": 45.193,
+   "sound": "giant_step",
+   "args": {
+    "size": 0.8,
+    "surface": "ground"
+   },
+   "gain_db": -31,
+   "pan": -0.21999999999999997
+  },
+  {
+   "t": 45.54,
+   "sound": "giant_step",
+   "args": {
+    "size": 0.8,
+    "surface": "ground"
+   },
+   "gain_db": -32.5,
+   "pan": -0.18
+  },
+  {
+   "t": 45.887,
+   "sound": "giant_step",
+   "args": {
+    "size": 0.8,
+    "surface": "ground"
+   },
+   "gain_db": -31,
+   "pan": -0.13999999999999999
+  },
+  {
+   "t": 46.233,
+   "sound": "giant_step",
+   "args": {
+    "size": 0.8,
+    "surface": "ground"
+   },
+   "gain_db": -32.5,
+   "pan": -0.1
+  },
+  {
+   "t": 46.58,
+   "sound": "giant_step",
+   "args": {
+    "size": 0.8,
+    "surface": "ground"
+   },
+   "gain_db": -31,
+   "pan": -0.06
+  },
+  {
+   "t": 46.927,
+   "sound": "giant_step",
+   "args": {
+    "size": 0.8,
+    "surface": "ground"
+   },
+   "gain_db": -32.5,
+   "pan": -0.020000000000000018
+  },
+  {
+   "t": 47.273,
+   "sound": "giant_step",
+   "args": {
+    "size": 0.8,
+    "surface": "ground"
+   },
+   "gain_db": -31,
+   "pan": 0.020000000000000018
+  },
+  {
+   "t": 47.62,
+   "sound": "giant_step",
+   "args": {
+    "size": 0.8,
+    "surface": "ground"
+   },
+   "gain_db": -32.5,
+   "pan": 0.06
+  },
+  {
+   "t": 47.967,
+   "sound": "giant_step",
+   "args": {
+    "size": 0.8,
+    "surface": "ground"
+   },
+   "gain_db": -31,
+   "pan": 0.09999999999999998
+  },
+  {
+   "t": 48.313,
+   "sound": "giant_step",
+   "args": {
+    "size": 0.8,
+    "surface": "ground"
+   },
+   "gain_db": -32.5,
+   "pan": 0.13999999999999996
+  },
+  {
+   "t": 48.66,
+   "sound": "giant_step",
+   "args": {
+    "size": 0.8,
+    "surface": "ground"
+   },
+   "gain_db": -31,
+   "pan": 0.18
+  },
+  {
+   "t": 49.007,
+   "sound": "giant_step",
+   "args": {
+    "size": 0.8,
+    "surface": "ground"
+   },
+   "gain_db": -32.5,
+   "pan": 0.22000000000000003
+  },
+  {
+   "t": 49.353,
+   "sound": "giant_step",
+   "args": {
+    "size": 0.8,
+    "surface": "ground"
+   },
+   "gain_db": -31,
+   "pan": 0.25999999999999995
+  },
+  {
+   "t": 49.7,
+   "sound": "giant_step",
+   "args": {
+    "size": 0.8,
+    "surface": "ground"
+   },
+   "gain_db": -32.5,
+   "pan": 0.3
+  },
+  {
+   "t": 49.85,
+   "sound": "giant_step",
+   "args": {
+    "size": 1.1,
+    "surface": "ground"
+   },
+   "gain_db": -23,
+   "pan": 0.5
+  },
+  {
+   "t": 51.2,
+   "sound": "giant_step",
+   "args": {
+    "size": 1.1,
+    "surface": "ground"
+   },
+   "gain_db": -24.5,
+   "pan": 0.0
+  },
+  {
+   "t": 52.9,
+   "sound": "wood_snap",
+   "args": {
+    "size": 1.4
+   },
+   "gain_db": -12,
+   "pan": 0.0,
+   "room": -16
+  },
+  {
+   "t": 53.15,
+   "sound": "giant_step",
+   "args": {
+    "size": 1.6
+   },
+   "gain_db": -18,
+   "pan": 0.0
+  },
+  {
+   "t": 56.3,
+   "sound": "car_pass",
+   "args": {
+    "dur": 1.8,
+    "size": 1.6
+   },
+   "gain_db": -22,
+   "pan": 0.35,
+   "room": -18
+  },
+  {
+   "t": 58.0,
+   "sound": "car_pass",
+   "args": {
+    "dur": 1.8,
+    "size": 1.6
+   },
+   "gain_db": -22,
+   "pan": -0.35,
+   "room": -18
+  },
+  {
+   "t": 59.7,
+   "sound": "car_pass",
+   "args": {
+    "dur": 1.8,
+    "size": 1.6
+   },
+   "gain_db": -22,
+   "pan": 0.35,
+   "room": -18
+  },
+  {
+   "t": 62.52,
+   "sound": "blanket_rustle",
+   "args": {
+    "dur": 0.25,
+    "softness": 0.2,
+    "intensity": 0.6
+   },
+   "gain_db": -26,
+   "pan": 0.1
+  },
+  {
+   "t": 63.15,
+   "sound": "giant_step",
+   "args": {
+    "size": 0.45
+   },
+   "gain_db": -22,
+   "pan": 0.1
+  },
+  {
+   "t": 63.65,
+   "sound": "giant_step",
+   "args": {
+    "size": 0.45
+   },
+   "gain_db": -27,
+   "pan": 0.1
+  },
+  {
+   "t": 64.0,
+   "sound": "giant_step",
+   "args": {
+    "size": 0.45
+   },
+   "gain_db": -31,
+   "pan": 0.1
+  }
+ ],
+ "music": {
+  "gain_db": 0.0,
+  "reverb_db": -9.0,
+  "pad_db": -6.0,
+  "pad_reverb_db": -4.0,
+  "strings_db": 8.0,
+  "drums_db": -7.0,
+  "leveler": {
+   "thr_rel_db": 4.0,
+   "ratio": 2.0,
+   "tau": 0.3
+  },
+  "end": 71.0,
+  "chords": [
+   [
+    4.2,
+    "Cm"
+   ],
+   [
+    6.6,
+    "Cm"
+   ],
+   [
+    7.9,
+    "Ab"
+   ],
+   [
+    9.2,
+    "Fm"
+   ],
+   [
+    10.5,
+    "G"
+   ],
+   [
+    11.8,
+    "Cm"
+   ],
+   [
+    13.15,
+    "Ab"
+   ],
+   [
+    14.5,
+    "Eb"
+   ],
+   [
+    15.85,
+    "G"
+   ],
+   [
+    17.2,
+    "Cm"
+   ],
+   [
+    18.5,
+    "Ab"
+   ],
+   [
+    19.8,
+    "Fm"
+   ],
+   [
+    21.1,
+    "G"
+   ],
+   [
+    22.4,
+    "Cm"
+   ],
+   [
+    23.7,
+    "Ab"
+   ],
+   [
+    25.0,
+    "Eb"
+   ],
+   [
+    26.3,
+    "G"
+   ],
+   [
+    27.6,
+    "Cm"
+   ],
+   [
+    29.0,
+    "Ab"
+   ],
+   [
+    30.4,
+    "Fm"
+   ],
+   [
+    31.8,
+    "G"
+   ],
+   [
+    33.2,
+    "Cm"
+   ],
+   [
+    34.6,
+    "Ab"
+   ],
+   [
+    36.0,
+    "Eb"
+   ],
+   [
+    37.4,
+    "G"
+   ],
+   [
+    38.8,
+    "Cm"
+   ],
+   [
+    40.2,
+    "Ab"
+   ],
+   [
+    41.6,
+    "Fm"
+   ],
+   [
+    43.0,
+    "G"
+   ],
+   [
+    44.4,
+    "Cm"
+   ],
+   [
+    45.75,
+    "Ab"
+   ],
+   [
+    47.1,
+    "Eb"
+   ],
+   [
+    48.45,
+    "G"
+   ],
+   [
+    49.8,
+    "Cm"
+   ],
+   [
+    51.15,
+    "Ab"
+   ],
+   [
+    52.5,
+    "Fm"
+   ],
+   [
+    53.85,
+    "G"
+   ],
+   [
+    55.2,
+    "Eb"
+   ],
+   [
+    56.5,
+    "Bb"
+   ],
+   [
+    57.8,
+    "Cm"
+   ],
+   [
+    59.1,
+    "Ab"
+   ],
+   [
+    60.4,
+    "Ab"
+   ],
+   [
+    62.4,
+    "Bb"
+   ],
+   [
+    64.4,
+    "Eb"
+   ],
+   [
+    66.4,
+    "Eb"
+   ]
+  ],
+  "sections": [
+   {
+    "t0": 4.2,
+    "t1": 6.6,
+    "style": "strings",
+    "vel": [
+     [
+      4.2,
+      0.42
+     ],
+     [
+      6.6,
+      0.36
+     ]
+    ],
+    "step": 0.3333333333333333,
+    "pattern": [
+     0,
+     0,
+     1,
+     0,
+     2,
+     0,
+     1,
+     0
+    ],
+    "octave": 1,
+    "sustain": 0.45
+   },
+   {
+    "t0": 6.6,
+    "t1": 55.2,
+    "style": "strings",
+    "vel": [
+     [
+      6.6,
+      0.3
+     ],
+     [
+      27.6,
+      0.34
+     ],
+     [
+      44.4,
+      0.38
+     ],
+     [
+      55.2,
+      0.42
+     ]
+    ],
+    "step": 0.3333333333333333,
+    "pattern": [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     2,
+     0
+    ],
+    "octave": 1,
+    "sustain": 0.3
+   },
+   {
+    "t0": 55.2,
+    "t1": 60.4,
+    "style": "strings",
+    "vel": [
+     [
+      55.2,
+      0.44
+     ],
+     [
+      60.4,
+      0.5
+     ]
+    ],
+    "step": 0.3333333333333333,
+    "pattern": [
+     0,
+     0,
+     1,
+     0,
+     2,
+     0,
+     1,
+     0
+    ],
+    "octave": 1,
+    "sustain": 0.55
+   },
+   {
+    "t0": 60.4,
+    "t1": 66.4,
+    "style": "strings",
+    "vel": [
+     [
+      60.4,
+      0.3
+     ],
+     [
+      66.4,
+      0.22
+     ]
+    ],
+    "step": 0.6666666666666666,
+    "pattern": [
+     0,
+     1
+    ],
+    "accent": [
+     1.0,
+     0.6
+    ],
+    "octave": 1,
+    "sustain": 0.35,
+    "len": 1.0
+   },
+   {
+    "t0": 66.4,
+    "t1": 71.0,
+    "style": "strings",
+    "vel": 0.22,
+    "step": 0.6666666666666666,
+    "pattern": [
+     0,
+     1,
+     2,
+     1
+    ],
+    "octave": 1,
+    "sustain": 0.4,
+    "len": 1.0
+   }
+  ],
+  "melody": [
+   [
+    17.2,
+    60,
+    0.32,
+    1
+   ],
+   [
+    17.867,
+    63,
+    0.3,
+    1
+   ],
+   [
+    18.533,
+    67,
+    0.32,
+    1
+   ],
+   [
+    19.2,
+    65,
+    0.3,
+    1
+   ],
+   [
+    19.867,
+    63,
+    0.3,
+    1
+   ],
+   [
+    33.2,
+    60,
+    0.32,
+    1
+   ],
+   [
+    33.867,
+    63,
+    0.3,
+    1
+   ],
+   [
+    34.533,
+    67,
+    0.33,
+    1
+   ],
+   [
+    35.2,
+    68,
+    0.32,
+    1
+   ],
+   [
+    35.867,
+    67,
+    0.32,
+    1
+   ],
+   [
+    49.8,
+    60,
+    0.32,
+    1
+   ],
+   [
+    50.467,
+    63,
+    0.32,
+    1
+   ],
+   [
+    51.133,
+    67,
+    0.34,
+    1
+   ],
+   [
+    51.8,
+    65,
+    0.32,
+    1
+   ],
+   [
+    52.467,
+    62,
+    0.34,
+    1
+   ],
+   [
+    55.2,
+    63,
+    0.38,
+    1
+   ],
+   [
+    55.867,
+    67,
+    0.38,
+    1
+   ],
+   [
+    56.533,
+    70,
+    0.4,
+    1
+   ],
+   [
+    57.2,
+    72,
+    0.42,
+    1
+   ],
+   [
+    57.867,
+    70,
+    0.4,
+    1
+   ],
+   [
+    58.533,
+    67,
+    0.4,
+    1
+   ],
+   [
+    61.2,
+    67,
+    0.2
+   ],
+   [
+    63.2,
+    63,
+    0.18
+   ]
+  ],
+  "pad": [
+   {
+    "t0": 4.2,
+    "t1": 6.65,
+    "notes": [
+     24,
+     31,
+     36,
+     43,
+     48
+    ],
+    "level": 1.5,
+    "attack": 0.12,
+    "release": 0.8,
+    "cutoff": 900,
+    "hp": 30
+   },
+   {
+    "t0": 6.6,
+    "t1": 55.25,
+    "notes": [
+     24,
+     36,
+     43,
+     48,
+     55
+    ],
+    "level": 0.75,
+    "attack": 0.6,
+    "release": 0.6,
+    "cutoff": 600,
+    "hp": 30
+   },
+   {
+    "t0": 55.2,
+    "t1": 60.45,
+    "notes": [
+     27,
+     39,
+     46,
+     51,
+     58
+    ],
+    "level": 0.95,
+    "attack": 0.4,
+    "release": 0.6,
+    "cutoff": 900,
+    "hp": 30
+   },
+   {
+    "t0": 60.4,
+    "t1": 70.7,
+    "notes": [
+     32,
+     44,
+     51,
+     56,
+     63
+    ],
+    "level": 0.7,
+    "attack": 0.8,
+    "release": 1.0,
+    "cutoff": 800,
+    "hp": 30
+   }
+  ],
+  "drums": [
+   [
+    4.2,
+    0.9,
+    "boom"
+   ],
+   [
+    4.2,
+    0.6,
+    "taiko"
+   ],
+   [
+    5.6,
+    0.7,
+    "boom"
+   ],
+   [
+    7.45,
+    0.4,
+    "taiko"
+   ],
+   [
+    20.1,
+    0.55,
+    "taiko"
+   ],
+   [
+    31.35,
+    0.85,
+    "boom"
+   ],
+   [
+    36.7,
+    0.85,
+    "boom"
+   ],
+   [
+    52.9,
+    0.85,
+    "boom"
+   ],
+   [
+    55.2,
+    0.7,
+    "boom"
+   ],
+   [
+    62.5,
+    0.4,
+    "taiko"
+   ],
+   [
+    66.4,
+    0.6,
+    "boom"
+   ]
+  ],
+  "drum_patterns": [
+   {
+    "t0": 6.6,
+    "t1": 31.2,
+    "step": 0.6666666666666666,
+    "pattern": [
+     1,
+     0,
+     0.55,
+     0
+    ],
+    "vel": [
+     [
+      6.6,
+      0.3
+     ],
+     [
+      31.2,
+      0.4
+     ]
+    ],
+    "kind": "taiko"
+   },
+   {
+    "t0": 31.8,
+    "t1": 52.7,
+    "step": 0.6666666666666666,
+    "pattern": [
+     1,
+     0,
+     0.55,
+     0
+    ],
+    "vel": [
+     [
+      31.8,
+      0.36
+     ],
+     [
+      52.7,
+      0.46
+     ]
+    ],
+    "kind": "taiko"
+   },
+   {
+    "t0": 53.4,
+    "t1": 55.1,
+    "step": 0.1,
+    "pattern": [
+     1
+    ],
+    "vel": [
+     [
+      53.4,
+      0.12
+     ],
+     [
+      55.1,
+      0.5
+     ]
+    ],
+    "kind": "tom"
+   },
+   {
+    "t0": 55.2,
+    "t1": 60.3,
+    "step": 0.3333333333333333,
+    "pattern": [
+     1,
+     0,
+     0.5,
+     0,
+     0.85,
+     0,
+     0.5,
+     0.4
+    ],
+    "vel": [
+     [
+      55.2,
+      0.45
+     ],
+     [
+      60.3,
+      0.55
+     ]
+    ],
+    "kind": "taiko"
+   }
+  ],
+  "stings": [
+   {
+    "t": 4.2,
+    "midi": 24,
+    "vel": 0.5,
+    "hold": 2.5
+   },
+   {
+    "t": 66.4,
+    "midi": 27,
+    "vel": 0.4,
+    "hold": 2.5
+   }
+  ],
+  "ducks": [],
+  "auto_duck": {
+   "db": -4.0,
+   "categories": [
+    "prop"
+   ],
+   "lookahead": 0.04,
+   "hold": 0.5,
+   "smooth": 0.15,
+   "max_len": 1.0
+  },
+  "eq": [
+   {
+    "f": 2800,
+    "q": 0.8,
+    "db": -2.0
+   },
+   {
+    "f": 6500,
+    "q": 0.6,
+    "db": -4.0
+   }
+  ]
+ }
+}
